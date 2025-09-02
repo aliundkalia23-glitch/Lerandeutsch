@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 كلمات ألمانية أساسية</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+            text-align: right;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .word-item {
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+        .word-item:last-child {
+            border-bottom: none;
+        }
+        .german-word {
+            font-size: 24px;
+            font-weight: bold;
+            color: #005A9C;
+            display: block;
+        }
+        .translation {
+            color: #555;
+            font-size: 18px;
+            margin: 5px 0;
+        }
+        .pronunciation {
+            color: #888;
+            font-style: italic;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>10 كلمات ألمانية أساسية</h1>
+        
+        <div class="word-item">
+            <span class="german-word">Hallo</span>
+            <span class="translation">مرحباً</span>
+            <span class="pronunciation">(النطق: هالو)</span>
+        </div>
+
+        <div class="word-item">
+            <span class="german-word">Danke</span>
+            <span class="translation">شكراً</span>
+            <span class="pronunciation">(النطق: دانكِه)</span>
+        </div>
+        
+        <div class="word-item">
+            <span class="german-word">Bitte</span>
+            <span class="translation">من فضلك</span>
+            <span class="pronunciation">(النطق: بيته)</span>
+        </div>
+
+        <div class="word-item">
+            <span class="german-word">Ja</span>
+            <span class="translation">نعم</span>
+            <span class="pronunciation">(النطق: يا)</span>
+        </div>
+
+        <div class="word-item">
+            <span class="german-word">Nein</span>
+            <span class="translation">لا</span>
+            <span class="pronunciation">(النطق: ناين)</span>
+        </div>
+
+        <div class="word-item">
+            <span class="german-word">Guten Morgen</span>
+            <span class="translation">صباح الخير</span>
+            <span class="pronunciation">(النطق: جوتِن مورجِن)</span>
+        </div>
+
+        <div class="word-item">
+            <span class="german-word">Guten Abend</span>
+            <span class="translation">مساء الخير</span>
+            <span class="pronunciation">(النطق: جوتِن آبِند)</span>
+        </div>
+
+        <div class="word-item">
+            <span class="german-word">Auf Wiedersehen</span>
+            <span class="translation">إلى اللقاء</span>
+            <span class="pronunciation">(النطق: آوف فيدر زين)</span>
+        </div>
+        
+        <div class="word-item">
+            <span class="german-word">Wie geht es Ihnen?</span>
+            <span class="translation">كيف حالك؟</span>
+            <span class="pronunciation">(النطق: في جيت إِس إينِن؟)</span>
+        </div>
+        
+        <div class="word-item">
+            <span class="german-word">Mir geht es gut</span>
+            <span class="translation">أنا بخير</span>
+            <span class="pronunciation">(النطق: مير جيت إِس جوت)</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
